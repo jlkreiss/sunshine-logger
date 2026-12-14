@@ -1,26 +1,25 @@
 # ☀️ Sunshine Logger · Compteur de soleil
 
-**Quand le soleil atteint-il vraiment ce coin de la pièce ?**  
-*When does the sun actually reach this spot?*
+[Lire en français](README.fr.md)
 
-Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). Nous publions les plans, les tests et leurs limites pour que d’autres puissent les vérifier et les améliorer.
+**When does sunlight actually reach this spot?**
 
-> **L’objet imaginé :** pose-le là où tu voudrais mettre une plante ou prendre ton café. Son carnet te montre les créneaux où le soleil atteint cet endroit, pas simplement si le ciel est clair. Par exemple : **10 h 20 → 11 h 45 · 1 h 25** (illustration, pas un relevé).
+A **TRM Open Hardware Studio** project from [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). We publish the designs, tests and their limits so others can check and improve them.
 
-**Aujourd’hui : banc v0.4, non prototypé.** Le programme enregistre les deux voies brutes en CSV via USB. L’écran, le carnet hebdomadaire et la détection automatique ne sont pas encore implémentés. Sept tests logiciels sur bus simulés ont réussi. Aucun essai derrière une fenêtre réelle.
+> **The idea:** Set it where you’d like to put a plant or drink your coffee. The log shows when the sun reaches that exact spot, not just whether the sky is clear. Example: **10:20–11:45 · 1 h 25 min** (illustration, not a reading).
 
-## Explore the bench · Explorer le banc
+**Current status: unbuilt v0.4 bench.** The software records two raw channels as CSV over USB. The screen, weekly log and automatic detection are not implemented. Seven simulated-bus tests passed. No test has been done behind a real window.
 
-- [Câblage et acquisition](BENCH.md) : deux capteurs VEML7700, un Pico et un petit disque d’ombre.
-- [Programme MicroPython](main.py) et [tests](test_main.py) : deux voies brutes, sans caméra ni cloud.
-- [Fiche d’essai pour un atelier](WINDOW-TEST.md) : lumière diffuse, rayon observé et reflet. Si les signaux se ressemblent, pas de verdict inventé.
+## Explore the bench
 
-**EN:** An open bench design for recording how light reaches a specific indoor spot. Two matched light sensors feed a Pico; one sits under a small shade. The current software logs readings, **not** sunshine hours. The key field question is whether contrast can separate direct sun from bright diffuse light and reflections through a real window. The tests only cover simulated sensor communication.
+- [Wiring and acquisition](BENCH.md): two matched VEML7700 sensors, a Pico and a small shade disc.
+- [MicroPython program](main.py) and [tests](test_main.py): two raw channels, no camera or cloud.
+- [Workshop test sheet](WINDOW-TEST.md): diffuse light, an observed direct beam and a reflection. The question is whether contrast can separate them behind a real window. If not, the result is indeterminate.
 
 ## Licences
 
-- Plan optique et câblage : [CERN-OHL-S-2.0](LICENSE-CERN-OHL-S-2.0.txt).
-- Documentation et fiche d’essai : [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt).
-- Programme et tests : [MIT](LICENSE-MIT.txt).
+- Optics and wiring: [CERN-OHL-S-2.0](LICENSE-CERN-OHL-S-2.0.txt).
+- Documentation and test sheet: [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt).
+- Software and tests: [MIT](LICENSE-MIT.txt).
 
-[Découvrir The Rebel Marketer](https://therebelmarketer.jlkreiss.com) · [Autre projet du Studio : Boussole à vibrations](https://github.com/jlkreiss/vibration-compass)
+[Explore The Rebel Marketer](https://therebelmarketer.jlkreiss.com) · [Also from the Studio: Vibration Compass](https://github.com/jlkreiss/vibration-compass)
