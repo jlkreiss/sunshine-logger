@@ -3,7 +3,7 @@
 **Quand le soleil atteint-il vraiment ce coin de la pièce ?**  
 *When does the sun actually reach this spot?*
 
-Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer). Nous publions les plans, les tests et leurs limites pour que d’autres puissent les vérifier et les améliorer.
+Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). Nous publions les plans, les tests et leurs limites pour que d’autres puissent les vérifier et les améliorer.
 
 > **L’objet imaginé :** pose-le là où tu voudrais mettre une plante ou prendre ton café. Son carnet te montre les créneaux où le soleil atteint cet endroit, pas simplement si le ciel est clair. Par exemple : **10 h 20 → 11 h 45 · 1 h 25** (illustration, pas un relevé).
 
@@ -23,4 +23,4 @@ Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://ther
 - Documentation et fiche d’essai : [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt).
 - Programme et tests : [MIT](LICENSE-MIT.txt).
 
-[Découvrir The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer) · [Autre projet du Studio : Boussole à vibrations](https://github.com/jlkreiss/vibration-compass)
+[Découvrir The Rebel Marketer](https://therebelmarketer.jlkreiss.com) · [Autre projet du Studio : Boussole à vibrations](https://github.com/jlkreiss/vibration-compass)
